@@ -12,7 +12,7 @@ function preparingfood(callback){
 }
 function paymeent(callback){
     setTimeout(()=> {
-        console.log("Payment Done!");  
+        console.log("Payment Done!6");  
         callback()
     },2000);
 }
