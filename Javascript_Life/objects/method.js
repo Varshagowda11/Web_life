@@ -1,16 +1,16 @@
 
 //!to print methods ,keys()  values()  entries()  fromentries()
-// let data={
-//     name:"somu",
-//     age:20,
-//     Flag:true
-// }
-// console.log(data);
-// console.log(Object.keys(data))
-// console.log(Object.values(data))
-// let newdata=Object.entries(data)
-// console.log(newdata)
-// console.log(Object.fromEntries(newdata))
+let data={
+    name:"somu",
+    age:20,
+    Flag:true
+}
+console.log(data);
+console.log(Object.keys(data))
+console.log(Object.values(data))
+let newdata=Object.entries(data)
+console.log(newdata)
+console.log(Object.fromEntries(newdata))
 
 
 
@@ -128,20 +128,20 @@
 // console.log(data)
 
 //!Object.is
-let user={
-    name:"somu",
-    age:20,
-    pan_no:1234,
-    LoggedIn:true
-}
-// let data=Object.is(user.age,20)
-let user1={
-    name:"rani",
-    age:20,
-}
-let data=Object.is(user,user1)
-// let data=Object.is(user,{name:"rani",age:20})
-console.log(data)
+// let user={
+//     name:"somu",
+//     age:20,
+//     pan_no:1234,
+//     LoggedIn:true
+// }
+// // let data=Object.is(user.age,20)
+// let user1={
+//     name:"rani",
+//     age:20,
+// }
+// let data=Object.is(user,user1)
+// // let data=Object.is(user,{name:"rani",age:20})
+// console.log(data)
 
 // let student = {};
 
