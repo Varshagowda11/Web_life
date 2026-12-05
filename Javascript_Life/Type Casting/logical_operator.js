@@ -36,7 +36,6 @@
 // let data= !!"somu"  //true
 
 // let data= !false  //true
-
 // console.log(data); 
 
 

@@ -5,8 +5,8 @@
 // addition(10,20)
 
 
-// let addition=(a,b)=> { console.log(a+b); }
-// addition(10,20)
+let addition=(a,b)=> { console.log(a+b); }
+addition(10,20)
 
 // let addition=(a,b)=>a+b
 // console.log(addition(10,20));
