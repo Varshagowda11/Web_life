@@ -53,15 +53,30 @@
 
 //!form handling
 
-let input=document.getElementById('input');
-input.addEventListener("change",handlinginput)
-function handlinginput(e)
-{
-    console.log(e.target.value);
-}
-let btn=document.getElementById('btn');
-btn.addEventListener("click",handlingbtn)
-function handlingbtn(e)
-{
-    e.preventDefault();
-}
+// let input=document.getElementById('input');
+// input.addEventListener("change",handlinginput)
+// function handlinginput(e)
+// {
+//     console.log(e.target.value);
+// }
+// let btn=document.getElementById('btn');
+// btn.addEventListener("click",handlingbtn)
+// function handlingbtn(e)
+// {
+//     e.preventDefault();
+// }
+
+// let input=document.getElementById('input');
+// input.addEventListener("change",handlinginput)
+// let inputvalue=''
+// function handlinginput(e)
+// {
+//     inputvalue=e.target.value;
+// }
+// let btn=document.getElementById('btn');
+// btn.addEventListener("click",handlingbtn)
+// function handlingbtn(e)
+// {
+//     e.preventDefault();
+//     console.log(inputvalue);
+// }
